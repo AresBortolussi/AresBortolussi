@@ -13,4 +13,6 @@ What you find here is mostly what I build for myself, often close to the hardwar
 - [visit-ledger](https://github.com/AresBortolussi/visit-ledger-public), a diary of meals out that started as a joke
 - [technical-journal](https://github.com/AresBortolussi/technical-journal), a Django site for my engineering notes
 
+Most of them are older than GitHub makes them look. They sat on my drives for years, and every now and then I lost a few nights to one. Between work and study I never had the time to finish them. In 2026 I picked them up again with the help of AI, which I also use to write code and to look after all of them at once. [The whole story](https://aresbortolussi.github.io/en/#storia) is on my site.
+
 There's more, with pictures, on [my site](https://aresbortolussi.github.io/en/) ([in italiano](https://aresbortolussi.github.io/)). I'm also on [LinkedIn](https://www.linkedin.com/in/ares-bortolussi/).
