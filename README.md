@@ -1,16 +1,16 @@
 # Ares Bortolussi
 
-Solution Architect & Technical Lead at GSNET Italia, and part of its red team. I assess projects, design their architecture and lead the teams that build them. I also teach programming, Linux and AI.
+I'm a Solution Architect and Technical Lead at GSNET Italia, where I also work with the red team. I look at what a project needs, design it and lead the people who build it. Outside the office I teach programming, Linux and AI.
 
-**[Portfolio](https://aresbortolussi.github.io/en/)** · [in italiano](https://aresbortolussi.github.io/) · [LinkedIn](https://www.linkedin.com/in/ares-bortolussi/)
+What you find here is mostly what I build for myself, often close to the hardware:
 
-| Area | Project | What it is |
-|---|---|---|
-| Low level | [z80-minios](https://github.com/AresBortolussi/z80-minios) | An operating system in Z80 assembly: boot ROM, crash-safe filesystem, shell, editor and Forth. |
-| | [z80-microsuite](https://github.com/AresBortolussi/z80-microsuite) | A calendar for it, written in Forth and in assembly with the same tests. |
-| | [entropy-bridge](https://github.com/AresBortolussi/entropy-bridge) | C reference code and VHDL circuits that must agree bit for bit in simulation. |
-| AI | [audio-autoencoder](https://github.com/AresBortolussi/audio-autoencoder) | Groups unlabelled audio with a PyTorch autoencoder, measured against simpler methods. |
-| Security | [opslog](https://github.com/AresBortolussi/opslog) | An activity log for authorized red-team work that shows if an entry was changed. |
-| Tools | [sql-toolkit](https://github.com/AresBortolussi/sql-toolkit-public) | Checks, draws and compares SQL schemas offline, and writes DDL to review. |
-| | [visit-ledger](https://github.com/AresBortolussi/visit-ledger-public) | A diary of meals out with a C engine, for Windows, macOS, Linux and Docker. |
-| | [technical-journal](https://github.com/AresBortolussi/technical-journal) | A Django site for engineering notes and a log of design decisions. |
+- [z80-minios](https://github.com/AresBortolussi/z80-minios), an operating system for a Z80 computer I'm designing from scratch, all in assembly
+- [z80-microsuite](https://github.com/AresBortolussi/z80-microsuite), a calendar for that system, written once in Forth and once in assembly
+- [entropy-bridge](https://github.com/AresBortolussi/entropy-bridge), VHDL circuits checked number by number against C code
+- [audio-autoencoder](https://github.com/AresBortolussi/audio-autoencoder), a small neural network that groups sounds without being told what they are
+- [opslog](https://github.com/AresBortolussi/opslog), a log for red-team work that shows if somebody edited it
+- [sql-toolkit](https://github.com/AresBortolussi/sql-toolkit-public), which finds mistakes in a SQL schema before the database does
+- [visit-ledger](https://github.com/AresBortolussi/visit-ledger-public), a diary of meals out that started as a joke
+- [technical-journal](https://github.com/AresBortolussi/technical-journal), a Django site for my engineering notes
+
+There's more, with pictures, on [my site](https://aresbortolussi.github.io/en/) ([in italiano](https://aresbortolussi.github.io/)). I'm also on [LinkedIn](https://www.linkedin.com/in/ares-bortolussi/).
